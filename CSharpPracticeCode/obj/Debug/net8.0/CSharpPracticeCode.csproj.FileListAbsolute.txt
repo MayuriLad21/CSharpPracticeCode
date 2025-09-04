@@ -1,0 +1,14 @@
+C:\Mayuri\Projects\CSharpPracticeCode\CSharpPracticeCode\bin\Debug\net8.0\CSharpPracticeCode.exe
+C:\Mayuri\Projects\CSharpPracticeCode\CSharpPracticeCode\bin\Debug\net8.0\CSharpPracticeCode.deps.json
+C:\Mayuri\Projects\CSharpPracticeCode\CSharpPracticeCode\bin\Debug\net8.0\CSharpPracticeCode.runtimeconfig.json
+C:\Mayuri\Projects\CSharpPracticeCode\CSharpPracticeCode\bin\Debug\net8.0\CSharpPracticeCode.dll
+C:\Mayuri\Projects\CSharpPracticeCode\CSharpPracticeCode\bin\Debug\net8.0\CSharpPracticeCode.pdb
+C:\Mayuri\Projects\CSharpPracticeCode\CSharpPracticeCode\obj\Debug\net8.0\CSharpPracticeCode.GeneratedMSBuildEditorConfig.editorconfig
+C:\Mayuri\Projects\CSharpPracticeCode\CSharpPracticeCode\obj\Debug\net8.0\CSharpPracticeCode.AssemblyInfoInputs.cache
+C:\Mayuri\Projects\CSharpPracticeCode\CSharpPracticeCode\obj\Debug\net8.0\CSharpPracticeCode.AssemblyInfo.cs
+C:\Mayuri\Projects\CSharpPracticeCode\CSharpPracticeCode\obj\Debug\net8.0\CSharpPracticeCode.csproj.CoreCompileInputs.cache
+C:\Mayuri\Projects\CSharpPracticeCode\CSharpPracticeCode\obj\Debug\net8.0\CSharpPracticeCode.dll
+C:\Mayuri\Projects\CSharpPracticeCode\CSharpPracticeCode\obj\Debug\net8.0\refint\CSharpPracticeCode.dll
+C:\Mayuri\Projects\CSharpPracticeCode\CSharpPracticeCode\obj\Debug\net8.0\CSharpPracticeCode.pdb
+C:\Mayuri\Projects\CSharpPracticeCode\CSharpPracticeCode\obj\Debug\net8.0\CSharpPracticeCode.genruntimeconfig.cache
+C:\Mayuri\Projects\CSharpPracticeCode\CSharpPracticeCode\obj\Debug\net8.0\ref\CSharpPracticeCode.dll
